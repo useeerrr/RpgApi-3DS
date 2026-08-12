@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "sqEU9D2rJfg=",
+  "dgSpecHash": "uyDsXKxtMPI=",
   "success": true,
-  "projectFilePath": "D:\\Bruh\\DS2\\Aula01\\RpgApi\\RpgApi.csproj",
+  "projectFilePath": "D:\\Bruh\\PW3\\RpgApi\\RpgApi.csproj",
   "expectedPackageFiles": [
     "D:\\NUGET_PACKAGES\\azure.core\\1.47.1\\azure.core.1.47.1.nupkg.sha512",
     "D:\\NUGET_PACKAGES\\azure.identity\\1.14.2\\azure.identity.1.14.2.nupkg.sha512",
@@ -61,10 +61,10 @@
     {
       "code": "NU1903",
       "level": "Warning",
-      "message": "Package 'Microsoft.OpenApi' 2.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-v5pm-xwqc-g5wc",
-      "projectPath": "D:\\Bruh\\DS2\\Aula01\\RpgApi\\RpgApi.csproj",
+      "message": "O pacote 'Microsoft.OpenApi' 2.0.0 tem uma alta vulnerabilidade de gravidade conhecida, https://github.com/advisories/GHSA-v5pm-xwqc-g5wc",
+      "projectPath": "D:\\Bruh\\PW3\\RpgApi\\RpgApi.csproj",
       "warningLevel": 1,
-      "filePath": "D:\\Bruh\\DS2\\Aula01\\RpgApi\\RpgApi.csproj",
+      "filePath": "D:\\Bruh\\PW3\\RpgApi\\RpgApi.csproj",
       "libraryId": "Microsoft.OpenApi",
       "targetGraphs": [
         "net10.0"

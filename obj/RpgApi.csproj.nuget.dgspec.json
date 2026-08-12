@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Bruh\\DS2\\Aula01\\RpgApi\\RpgApi.csproj": {}
+    "D:\\Bruh\\PW3\\RpgApi\\RpgApi.csproj": {}
   },
   "projects": {
-    "D:\\Bruh\\DS2\\Aula01\\RpgApi\\RpgApi.csproj": {
+    "D:\\Bruh\\PW3\\RpgApi\\RpgApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Bruh\\DS2\\Aula01\\RpgApi\\RpgApi.csproj",
+        "projectUniqueName": "D:\\Bruh\\PW3\\RpgApi\\RpgApi.csproj",
         "projectName": "RpgApi",
-        "projectPath": "D:\\Bruh\\DS2\\Aula01\\RpgApi\\RpgApi.csproj",
+        "projectPath": "D:\\Bruh\\PW3\\RpgApi\\RpgApi.csproj",
         "packagesPath": "D:\\NUGET_PACKAGES",
-        "outputPath": "D:\\Bruh\\DS2\\Aula01\\RpgApi\\obj\\",
+        "outputPath": "D:\\Bruh\\PW3\\RpgApi\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
