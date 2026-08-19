@@ -80,11 +80,9 @@ namespace RpgApi.services
             
             sql.AppendLine("order by p.PontosVida desc, p.Vitorias desc ");
 
-             
-
              var resultado = _context.Database.SqlQueryRaw<PersonagemDto>(sql.ToString(), parameters.ToArray());
 
-          return resultado.ToList();
+          return await resultado.ToListAsync();
         }
     }
 }
